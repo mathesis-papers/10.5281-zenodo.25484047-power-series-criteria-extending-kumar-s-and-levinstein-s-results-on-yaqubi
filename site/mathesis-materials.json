@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1"
+}

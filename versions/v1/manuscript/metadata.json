@@ -1,0 +1,23 @@
+{
+  "id": "yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1",
+  "revision": 1,
+  "problem_ids": [
+    "yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1"
+  ],
+  "topic": "Exact powers of two for tuples of partitions with designated summands and power series with the same initial coefficients",
+  "title": "Power series criteria extending Kumar's and Levinstein's results on Yaqubi and Mirzavaziri's designated summand conjectures",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Kumar's Theorems 1 and 2 (13 December 2026) and Levinstein's Theorem 1 (26 November 2026) on Yaqubi and Mirzavaziri's Conjectures 6.1 and 6.2 (arXiv:2611.05623v1, §6, p. 19) by characterizing the integral series with the same initial coefficients that obey their divisibility laws. For unrestricted parts the decisive conditions concern the reciprocal and square. For odd parts the series and its sixth power suffice. In both cases degrees three and seven determine the exact common power of two at every tuple length.",
+  "summary": "For integral series with the specified coefficients through degree seven, two conditions per series characterize the exact valuations on 4n+3. The written proof extends Kumar and Levinstein. The pinned Lean result covers the unrestricted partition law. A finite calculation reproduces the exceptional degree-seven residues.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/dc76a770717c04af6f5208d9ccd656fdf34d3b46/D5/S3/Arith/ModularForms/DesignatedSummandCongruence.lean#L492"
+}
