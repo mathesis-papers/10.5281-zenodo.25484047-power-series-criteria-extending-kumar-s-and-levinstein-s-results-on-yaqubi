@@ -5,13 +5,15 @@
 We extend Kumar's Theorems 1 and 2 (13 December 2026) and Levinstein's Theorem 1 (26 November 2026) on Yaqubi and Mirzavaziri's Conjectures 6.1 and 6.2 (arXiv:2611.05623v1, §6, p. 19) by characterizing the integral series with the same initial coefficients that obey their divisibility laws. For unrestricted parts the decisive conditions concern the reciprocal and square. For odd parts the series and its sixth power suffice. In both cases degrees three and seven determine the exact common power of two at every tuple length.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25484048](https://doi.org/10.5281/zenodo.25484048)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25484047](https://doi.org/10.5281/zenodo.25484047)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Power series criteria extending Kumar's and Levinstein's results on Yaqubi and Mirzavaziri's designated summand conjectures. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1?version=1
+Haobo Ma, Wenlin Zhang (2026). Power series criteria extending Kumar's and Levinstein's results on Yaqubi and Mirzavaziri's designated summand conjectures. Mathesis, version 1. https://doi.org/10.5281/zenodo.25484048
 
 ## Statement progress
 
